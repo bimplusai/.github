@@ -1,0 +1,2 @@
+# .github
+BIMplusAI organization profile
